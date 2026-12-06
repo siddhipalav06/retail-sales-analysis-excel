@@ -6,7 +6,7 @@
 - [x] Fixed store names, case and extra spaces (903 rows)
 - [x] Converted text dates to real dates (684 rows)
 - [x] Missing Customer ID, Payment Mode, Discount %
-- [ ] Negative or zero Qty
+- [x] Negative or zero Qty
 - [ ] Unit price typos
 - [ ] Cleaning_Log completed
 
