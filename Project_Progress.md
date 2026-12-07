@@ -7,7 +7,7 @@
 - [x] Converted text dates to real dates (684 rows)
 - [x] Missing Customer ID, Payment Mode, Discount %
 - [x] Negative or zero Qty
-- [ ] Unit price typos
+- [x] Unit price typos
 - [ ] Cleaning_Log completed
 
 ## Step 2: Calculated columns (Revenue, Profit, Margin %, Month)
