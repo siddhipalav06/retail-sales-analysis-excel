@@ -8,7 +8,7 @@
 - [x] Missing Customer ID, Payment Mode, Discount %
 - [x] Negative or zero Qty
 - [x] Unit price typos
-- [ ] Cleaning_Log completed
+- [x] Cleaning_Log completed
 
 ## Step 2: Calculated columns (Revenue, Profit, Margin %, Month)
 - [ ] Not started
