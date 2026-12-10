@@ -11,7 +11,7 @@
 - [x] Cleaning_Log completed
 
 ## Step 2: Calculated columns (Revenue, Profit, Margin %, Month)
-- [] Not started
+- [x] started
 
 ## Step 3: Analysis with formulas (SUMIFS, COUNTIFS, lookups)
 - [ ] Not started
