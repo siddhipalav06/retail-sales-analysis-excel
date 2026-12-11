@@ -20,4 +20,6 @@ Microsoft Excel: data cleaning, formulas, pivot tables, charts
 - [ ] Step 5: One-page summary dashboard
 
 ## Files
-- FreshKart_Sales_2025_Cleaned.xlsx: cleaned data with calculated columns and Cleaning_Log
+- `FreshKart_Sales_2025_Raw.xlsx`: original raw export (untouched)
+- `FreshKart_Sales_2025_Cleaned.xlsx`: cleaned data with calculated columns and Cleaning_Log
+- `Project_Progress.md`: step-by-step tracker
