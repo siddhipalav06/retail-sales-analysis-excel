@@ -13,11 +13,11 @@ Microsoft Excel: data cleaning, formulas, pivot tables, charts
 3. Where are we losing margin?
 
 ## Project status
-- [x] Step 1: Data cleaning (in progress)
-- [x] Step 2: Calculated columns (Revenue, Profit, Margin %)
-- [ ] Step 3: Analysis with formulas
+- [x] Step 1: Data cleaning (done)
+- [x] Step 2: Calculated columns (Revenue, Cost, Profit, Margin, Month, Quarter, Flag)
+- [ ] Step 3: Lookups and analysis with formulas (in progress)
 - [ ] Step 4: Pivot tables and charts
 - [ ] Step 5: One-page summary dashboard
 
 ## Files
-- `FreshKart_Sales_2025_Raw.xlsx`: original raw export
+- FreshKart_Sales_2025_Cleaned.xlsx: cleaned data with calculated columns and Cleaning_Log
