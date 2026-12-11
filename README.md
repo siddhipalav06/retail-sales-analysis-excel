@@ -14,7 +14,7 @@ Microsoft Excel: data cleaning, formulas, pivot tables, charts
 
 ## Project status
 - [x] Step 1: Data cleaning (in progress)
-- [] Step 2: Calculated columns (Revenue, Profit, Margin %)
+- [x] Step 2: Calculated columns (Revenue, Profit, Margin %)
 - [ ] Step 3: Analysis with formulas
 - [ ] Step 4: Pivot tables and charts
 - [ ] Step 5: One-page summary dashboard
