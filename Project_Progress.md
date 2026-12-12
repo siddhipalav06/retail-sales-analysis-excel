@@ -19,15 +19,14 @@
 - [x] Quarter
 - [x] Loss Flag
 
-## Step 3: Analysis with formulas (SUMIFS, COUNTIFS, lookups) (In Progress)
+## Step 3: Analysis with formulas (SUMIFS, COUNTIFS, lookups) (Done)
 - [x] Store Region using VLOOKUP
 - [x] Target Margin % using VLOOKUP
 - [x] Brand using INDEX-MATCH
 - [x] XLOOKUP practice in Google Sheets
-- [ ] SUMIFS / COUNTIFS summary analysis
+- [x] SUMIFS / COUNTIFS summary analysis
 
-## Step 4: Pivot tables and charts
-- [ ] Not started
+## Step 4: Pivot tables and charts (In Progress)
 - [ ] Revenue by region
 - [ ] Profit by category
 
