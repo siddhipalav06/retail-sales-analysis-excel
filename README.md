@@ -1,11 +1,13 @@
 # Retail Sales & Profitability Analysis (Excel)
 
-Cleaned and analysed 10,000+ retail sales records to find top-performing stores and products, declining locations, and margin leaks, and presented the findings in a one-page summary dashboard.
+Cleaned and analysed 10,000+ simulated retail sales records to understand store and product performance, compare regional profitability, identify margin leaks, and develop data-driven business insights through pivot tables, charts, and a one-page summary dashboard.
 
 *Dataset: practice dataset (simulated retail sales data).*
 
 ## Tools
-Microsoft Excel: data cleaning, formulas, pivot tables, charts
+Microsoft Excel 2019: data cleaning, formulas, pivot tables, charts
+Google Sheets: lookup formula practice
+VLOOKUP, INDEX-MATCH, XLOOKUP
 
 ## Business questions
 1. Which stores and products make the most money?
@@ -14,8 +16,8 @@ Microsoft Excel: data cleaning, formulas, pivot tables, charts
 
 ## Project status
 - [x] Step 1: Data cleaning (done)
-- [x] Step 2: Calculated columns (Revenue, Cost, Profit, Margin, Month, Quarter, Flag)
-- [ ] Step 3: Lookups and analysis with formulas (in progress)
+- [x] Step 2: Calculated columns (Revenue, Cost, Profit, Margin, Month, Quarter, Flag) (done)
+- [x] Step 3: Lookups and analysis with formulas (done)
 - [ ] Step 4: Pivot tables and charts
 - [ ] Step 5: One-page summary dashboard
 
