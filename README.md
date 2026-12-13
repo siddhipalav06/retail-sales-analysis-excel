@@ -1,7 +1,6 @@
 # Retail Sales & Profitability Analysis (Excel)
 
-Cleaned and analysed 10,000+ simulated retail sales records to understand store and product performance, compare regional profitability, identify margin leaks, and develop data-driven business insights through pivot tables, charts, and a one-page summary dashboard.
-
+Analysed 9,949 simulated retail sales records to evaluate revenue, profitability, regional performance, store performance, product categories, and profit margins using Microsoft Excel.
 *Dataset: practice dataset (simulated retail sales data).*
 
 ## Tools
@@ -18,7 +17,7 @@ VLOOKUP, INDEX-MATCH, XLOOKUP
 - [x] Step 1: Data cleaning (done)
 - [x] Step 2: Calculated columns (Revenue, Cost, Profit, Margin, Month, Quarter, Flag) (done)
 - [x] Step 3: Lookups and analysis with formulas (done)
-- [ ] Step 4: Pivot tables and charts
+- [x] Step 4: Pivot tables and charts
 - [ ] Step 5: One-page summary dashboard
 
 ## Files
