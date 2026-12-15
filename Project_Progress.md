@@ -38,8 +38,8 @@
 - [x] Loss-Making Products
 
 ## Step 5: One-page summary dashboard (In Progress)
-- [ ] Not started
-- [ ] KPI summary
-- [ ] Charts and visualisations
-- [ ] Business insights
-- [ ] Recommendations
+- [x] Not started
+- [x] KPI summary
+- [x] Charts and visualisations
+- [x] Business insights
+- [x] Recommendations
